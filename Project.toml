@@ -1,0 +1,12 @@
+name = "Quantikz"
+uuid = "b0d11df0-b1d0-11ee-392b-d7d44057e9ef"
+authors = ["Avika Joshi <avikaintern@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
+
+[compat]
+CairoMakie = "0.13.5"
+Revise = "3.7.6"
